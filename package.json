@@ -1,0 +1,21 @@
+{
+  "name": "cv-generateur",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Génère un CV web multi-thèmes à partir d'un fichier JSON Resume / Builds a multi-theme web resume from a JSON Resume file",
+  "license": "MIT",
+  "scripts": {
+    "generer": "bash .scripts/generate.sh",
+    "valider": "resume validate --resume exemple/cv-fictif.fr.json",
+    "serve": "resume serve"
+  },
+  "dependencies": {
+    "jsonresume-theme-elegant": "^1.16.1",
+    "jsonresume-theme-flat": "^0.3.7",
+    "jsonresume-theme-kendall": "^0.2.0",
+    "jsonresume-theme-macchiato": "^1.1.0",
+    "jsonresume-theme-onepage-plus": "^1.1.0",
+    "jsonresume-theme-stackoverflow": "^3.3.0",
+    "resume-cli": "^3.0.8"
+  }
+}

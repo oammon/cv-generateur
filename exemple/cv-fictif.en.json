@@ -1,0 +1,136 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Camille Exemple",
+    "label": "DevOps Engineer — fictional resume, tool sample",
+    "image": "avatar.svg",
+    "email": "camille@example.com",
+    "url": "https://example.com",
+    "summary": "Fictional resume — tool sample. Camille Exemple does not exist: this profile only shows how the themes render. An imaginary DevOps engineer, comfortable with containers, continuous integration and monitoring.",
+    "location": {
+      "city": "Lyon",
+      "countryCode": "FR",
+      "region": "Auvergne-Rhône-Alpes"
+    },
+    "profiles": [
+      {
+        "network": "Website",
+        "username": "camille-exemple",
+        "url": "https://example.com/camille-exemple"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Démo Cloud SAS",
+      "position": "Senior DevOps Engineer",
+      "url": "https://example.com/demo-cloud",
+      "startDate": "2022-03-01",
+      "summary": "Imaginary web application hosting company.",
+      "highlights": [
+        "Built a demonstration Kubernetes cluster and its Helm deployments",
+        "CI/CD pipelines: tests, image builds, progressive rollout",
+        "Monitoring with Prometheus and Grafana, documented alerts"
+      ]
+    },
+    {
+      "name": "Exemple Logistique",
+      "position": "Systems Administrator",
+      "url": "https://example.com/exemple-logistique",
+      "startDate": "2019-01-01",
+      "endDate": "2022-02-28",
+      "summary": "Imaginary parcel delivery company.",
+      "highlights": [
+        "Automated Linux servers with Ansible",
+        "Moved internal applications to Docker containers",
+        "Tested backups and written recovery procedures"
+      ]
+    },
+    {
+      "name": "Fictive Informatique",
+      "position": "Operations Technician",
+      "url": "https://example.com/fictive-informatique",
+      "startDate": "2016-09-01",
+      "endDate": "2018-12-31",
+      "summary": "Imaginary IT services company.",
+      "highlights": [
+        "Daily follow-up of servers and backups",
+        "Wrote the team knowledge base"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Université Imaginaire",
+      "area": "Networks and systems",
+      "studyType": "Professional bachelor's degree",
+      "startDate": "2015-09-01",
+      "endDate": "2016-06-30"
+    },
+    {
+      "institution": "Institut Fictif de Technologie",
+      "area": "Computer science",
+      "studyType": "Two-year technical degree",
+      "startDate": "2013-09-01",
+      "endDate": "2015-06-30"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Kubernetes certification (sample)",
+      "date": "2023-05-01",
+      "issuer": "Fictional body"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Containers",
+      "level": "Advanced",
+      "keywords": ["Docker", "Kubernetes", "Helm"]
+    },
+    {
+      "name": "Continuous integration",
+      "level": "Advanced",
+      "keywords": ["GitLab CI", "GitHub Actions", "Automated tests"]
+    },
+    {
+      "name": "Monitoring",
+      "level": "Intermediate",
+      "keywords": ["Prometheus", "Grafana", "Centralised logs"]
+    },
+    {
+      "name": "Automation",
+      "level": "Intermediate",
+      "keywords": ["Ansible", "Terraform", "Bash", "Python"]
+    }
+  ],
+  "languages": [
+    { "language": "French", "fluency": "Native speaker" },
+    { "language": "English", "fluency": "Fluent" }
+  ],
+  "interests": [
+    { "name": "Hiking", "keywords": ["Mountains", "Maps"] },
+    { "name": "Free software", "keywords": ["Documentation", "Translation"] }
+  ],
+  "projects": [
+    {
+      "name": "Demo dashboard",
+      "description": "Fictional project: a small dashboard showing the status of test services.",
+      "highlights": ["Static page", "Sample data"],
+      "url": "https://example.com/projet-tableau",
+      "startDate": "2024-01-01"
+    },
+    {
+      "name": "Pipeline template",
+      "description": "Fictional project: a reusable pipeline template to build and test a Docker image.",
+      "highlights": ["Commented template", "Usage examples"],
+      "url": "https://example.com/projet-pipeline",
+      "startDate": "2023-06-01"
+    }
+  ],
+  "meta": {
+    "canonical": "https://example.com",
+    "version": "v1.0.0",
+    "lastModified": "2026-12-02T00:00:00"
+  }
+}

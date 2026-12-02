@@ -1,0 +1,136 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Camille Exemple",
+    "label": "Ingénieur·e DevOps — CV fictif, exemple de l'outil",
+    "image": "avatar.svg",
+    "email": "camille@example.com",
+    "url": "https://example.com",
+    "summary": "CV fictif — exemple de l'outil. Camille Exemple n'existe pas : ce profil sert uniquement à montrer le rendu des thèmes. Ingénieur·e DevOps imaginaire, à l'aise avec les conteneurs, l'intégration continue et la supervision.",
+    "location": {
+      "city": "Lyon",
+      "countryCode": "FR",
+      "region": "Auvergne-Rhône-Alpes"
+    },
+    "profiles": [
+      {
+        "network": "Site",
+        "username": "camille-exemple",
+        "url": "https://example.com/camille-exemple"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Démo Cloud SAS",
+      "position": "Ingénieur·e DevOps confirmé·e",
+      "url": "https://example.com/demo-cloud",
+      "startDate": "2022-03-01",
+      "summary": "Entreprise imaginaire d'hébergement d'applications web.",
+      "highlights": [
+        "Mise en place d'un cluster Kubernetes de démonstration et de ses déploiements Helm",
+        "Pipelines CI/CD : tests, construction d'images, déploiement progressif",
+        "Supervision avec Prometheus et Grafana, alertes documentées"
+      ]
+    },
+    {
+      "name": "Exemple Logistique",
+      "position": "Administrateur·rice systèmes",
+      "url": "https://example.com/exemple-logistique",
+      "startDate": "2019-01-01",
+      "endDate": "2022-02-28",
+      "summary": "Entreprise imaginaire de transport de colis.",
+      "highlights": [
+        "Automatisation des serveurs Linux avec Ansible",
+        "Passage des applications internes en conteneurs Docker",
+        "Sauvegardes testées et procédures de reprise rédigées"
+      ]
+    },
+    {
+      "name": "Fictive Informatique",
+      "position": "Technicien·ne d'exploitation",
+      "url": "https://example.com/fictive-informatique",
+      "startDate": "2016-09-01",
+      "endDate": "2018-12-31",
+      "summary": "Société de services imaginaire.",
+      "highlights": [
+        "Suivi quotidien des serveurs et des sauvegardes",
+        "Rédaction de la base de connaissances de l'équipe"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Université Imaginaire",
+      "area": "Réseaux et systèmes",
+      "studyType": "Licence professionnelle",
+      "startDate": "2015-09-01",
+      "endDate": "2016-06-30"
+    },
+    {
+      "institution": "Institut Fictif de Technologie",
+      "area": "Informatique",
+      "studyType": "DUT",
+      "startDate": "2013-09-01",
+      "endDate": "2015-06-30"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Certification Kubernetes (exemple)",
+      "date": "2023-05-01",
+      "issuer": "Organisme fictif"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Conteneurs",
+      "level": "Avancé",
+      "keywords": ["Docker", "Kubernetes", "Helm"]
+    },
+    {
+      "name": "Intégration continue",
+      "level": "Avancé",
+      "keywords": ["GitLab CI", "GitHub Actions", "Tests automatisés"]
+    },
+    {
+      "name": "Supervision",
+      "level": "Intermédiaire",
+      "keywords": ["Prometheus", "Grafana", "Journaux centralisés"]
+    },
+    {
+      "name": "Automatisation",
+      "level": "Intermédiaire",
+      "keywords": ["Ansible", "Terraform", "Bash", "Python"]
+    }
+  ],
+  "languages": [
+    { "language": "Français", "fluency": "Langue maternelle" },
+    { "language": "Anglais", "fluency": "Courant" }
+  ],
+  "interests": [
+    { "name": "Randonnée", "keywords": ["Montagne", "Cartes"] },
+    { "name": "Logiciel libre", "keywords": ["Documentation", "Traduction"] }
+  ],
+  "projects": [
+    {
+      "name": "Tableau de bord de démonstration",
+      "description": "Projet fictif : petit tableau de bord qui affiche l'état de services de test.",
+      "highlights": ["Page statique", "Données d'exemple"],
+      "url": "https://example.com/projet-tableau",
+      "startDate": "2024-01-01"
+    },
+    {
+      "name": "Modèle de pipeline",
+      "description": "Projet fictif : modèle de pipeline réutilisable pour construire et tester une image Docker.",
+      "highlights": ["Gabarit commenté", "Exemples d'utilisation"],
+      "url": "https://example.com/projet-pipeline",
+      "startDate": "2023-06-01"
+    }
+  ],
+  "meta": {
+    "canonical": "https://example.com",
+    "version": "v1.0.0",
+    "lastModified": "2026-12-02T00:00:00"
+  }
+}
